@@ -1,0 +1,30 @@
+{
+  "name": "Smart HR Onboarding - skeleton",
+  "nodes": [
+    {
+      "name": "Trigger from SN Case",
+      "type": "servicenowTrigger",
+      "position": [
+        200,
+        300
+      ]
+    },
+    {
+      "name": "Create IT Provisioning Tasks",
+      "type": "httpRequest",
+      "position": [
+        500,
+        300
+      ]
+    },
+    {
+      "name": "Notify Stakeholders",
+      "type": "email",
+      "position": [
+        800,
+        300
+      ]
+    }
+  ],
+  "connections": {}
+}

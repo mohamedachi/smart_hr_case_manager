@@ -1,0 +1,1 @@
+Delivered a Smart HR Case Manager leveraging Gemini-based RAG and agentic automation with ServiceNow HRSD and n8n orchestration—automating HR inquiries and multi-step onboarding while preserving governance and PII safety.
